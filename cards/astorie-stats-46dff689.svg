@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="300" viewBox="0 0 840 300" role="img" aria-labelledby="t d">
   <title id="t">Work at Astorie: Jul 2026 – Dec 2026</title>
-  <desc id="d">12,404 contributions over 131 active days. Current streak 44 days, longest 44 days.</desc>
+  <desc id="d">12,810 contributions over 132 active days. Current streak 45 days, longest 45 days.</desc>
   <style>
     :root { --bg:#ffffff; --border:#d0d7de; --ink:#1f2328; --ink2:#59636e; --muted:#818b98; --grid:#eaeef2; --bar:#2f6fde; }
     @media (prefers-color-scheme: dark) {
@@ -21,16 +21,16 @@
   <text class="h" x="24" y="36">Work at Astorie</text>
   <text class="sub" x="24" y="55">Jul 2026 – Dec 2026 · private repos, as @soham406 · updated daily</text>
   <g transform="translate(24,92)">
-    <text class="num" x="0" y="0">12,404</text><text class="lbl" x="0" y="20">contributions</text>
-    <text class="num" x="150" y="0">131</text><text class="lbl" x="150" y="20">active days</text>
-    <text class="num" x="0" y="66">44</text><text class="lbl" x="0" y="86">day current streak</text>
-    <text class="num" x="150" y="66">44</text><text class="lbl" x="150" y="86">day longest streak</text>
+    <text class="num" x="0" y="0">12,810</text><text class="lbl" x="0" y="20">contributions</text>
+    <text class="num" x="150" y="0">132</text><text class="lbl" x="150" y="20">active days</text>
+    <text class="num" x="0" y="66">45</text><text class="lbl" x="0" y="86">day current streak</text>
+    <text class="num" x="150" y="66">45</text><text class="lbl" x="150" y="86">day longest streak</text>
     <text class="sub" x="0" y="140">Contributions = commits, PRs, reviews and issues</text>
   </g>
   <text class="lbl" x="440" y="36">Contributions per month</text>
   <line class="grid" x1="440" y1="250" x2="816" y2="250"/>
   <line class="grid" x1="440" y1="174.9" x2="816" y2="174.9"/><text class="ax" x="816" y="170.9" style="text-anchor:end">2,000</text><line class="grid" x1="440" y1="99.9" x2="816" y2="99.9"/><text class="ax" x="816" y="95.9" style="text-anchor:end">4,000</text>
-  <path class="bar" d="M452 250 V243.4 a4 4 0 0 1 4 -4 h28 a4 4 0 0 1 4 4 V250 Z"/><path class="bar" d="M512 250 V229.0 a4 4 0 0 1 4 -4 h28 a4 4 0 0 1 4 4 V250 Z"/><path class="bar" d="M572 250 V200.4 a4 4 0 0 1 4 -4 h28 a4 4 0 0 1 4 4 V250 Z"/><path class="bar" d="M632 250 V105.7 a4 4 0 0 1 4 -4 h28 a4 4 0 0 1 4 4 V250 Z"/><path class="bar" d="M692 250 V94.0 a4 4 0 0 1 4 -4 h28 a4 4 0 0 1 4 4 V250 Z"/><path class="bar" d="M752 250 V185.8 a4 4 0 0 1 4 -4 h28 a4 4 0 0 1 4 4 V250 Z"/>
-  <text class="val" x="470.0" y="233.4">282</text><text class="ax" x="470.0" y="268">Jul</text><text class="val" x="530.0" y="219.0">665</text><text class="ax" x="530.0" y="268">Aug</text><text class="val" x="590.0" y="190.4">1,427</text><text class="ax" x="590.0" y="268">Sep</text><text class="val" x="650.0" y="95.7">3,950</text><text class="ax" x="650.0" y="268">Oct</text><text class="val" x="710.0" y="84.0">4,263</text><text class="ax" x="710.0" y="268">Nov</text><text class="val" x="770.0" y="175.8">1,817</text><text class="ax" x="770.0" y="268">Dec*</text>
-  <text class="ax" x="816" y="288" style="text-anchor:end">*Dec to date (Dec 8)</text>
+  <path class="bar" d="M452 250 V243.4 a4 4 0 0 1 4 -4 h28 a4 4 0 0 1 4 4 V250 Z"/><path class="bar" d="M512 250 V229.0 a4 4 0 0 1 4 -4 h28 a4 4 0 0 1 4 4 V250 Z"/><path class="bar" d="M572 250 V200.4 a4 4 0 0 1 4 -4 h28 a4 4 0 0 1 4 4 V250 Z"/><path class="bar" d="M632 250 V105.7 a4 4 0 0 1 4 -4 h28 a4 4 0 0 1 4 4 V250 Z"/><path class="bar" d="M692 250 V94.0 a4 4 0 0 1 4 -4 h28 a4 4 0 0 1 4 4 V250 Z"/><path class="bar" d="M752 250 V170.6 a4 4 0 0 1 4 -4 h28 a4 4 0 0 1 4 4 V250 Z"/>
+  <text class="val" x="470.0" y="233.4">282</text><text class="ax" x="470.0" y="268">Jul</text><text class="val" x="530.0" y="219.0">665</text><text class="ax" x="530.0" y="268">Aug</text><text class="val" x="590.0" y="190.4">1,427</text><text class="ax" x="590.0" y="268">Sep</text><text class="val" x="650.0" y="95.7">3,950</text><text class="ax" x="650.0" y="268">Oct</text><text class="val" x="710.0" y="84.0">4,263</text><text class="ax" x="710.0" y="268">Nov</text><text class="val" x="770.0" y="160.6">2,223</text><text class="ax" x="770.0" y="268">Dec*</text>
+  <text class="ax" x="816" y="288" style="text-anchor:end">*Dec to date (Dec 9)</text>
 </svg>
