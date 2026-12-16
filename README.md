@@ -3,13 +3,13 @@
 Software engineer at [Astorie](https://astorie.ai), working on AI agents, creative tooling and the platform behind them.
 
 <!-- STATS:START -->
-<img src="https://raw.githubusercontent.com/SohamShitole/SohamShitole/main/cards/terminal-25b74486.svg" alt="Terminal: whoami, contributions in the last year, current focus" width="100%">
+<img src="https://raw.githubusercontent.com/SohamShitole/SohamShitole/main/cards/terminal-c3efabd8.svg" alt="Terminal: whoami, contributions in the last year, current focus" width="100%">
 
-<img src="https://raw.githubusercontent.com/SohamShitole/SohamShitole/main/cards/highlights-60ad15e5.svg" alt="Highlights: 200K+ users and 1.8M+ AI generations at Astorie, 150+ businesses and $50M+ ad spend at AdsGency AI, 1.6M+ lines of code and 100+ features shipped" width="100%">
+<img src="https://raw.githubusercontent.com/SohamShitole/SohamShitole/main/cards/highlights-8ac5a959.svg" alt="Highlights: 200K+ users and 1.8M+ AI generations at Astorie, 150+ businesses and $50M+ ad spend at AdsGency AI, 1.6M+ lines of code and 100+ features shipped" width="100%">
 
-<img src="https://raw.githubusercontent.com/SohamShitole/SohamShitole/main/cards/city-36b348fb.svg" alt="Contribution city: one building per day over the last 12 months" width="100%">
+<img src="https://raw.githubusercontent.com/SohamShitole/SohamShitole/main/cards/city-c4eca031.svg" alt="Contribution city: one building per day over the last 12 months" width="100%">
 
-<img src="https://raw.githubusercontent.com/SohamShitole/SohamShitole/main/cards/timeline-238189c8.svg" alt="Career timeline: Adsgency AI, then Astorie" width="100%">
+<img src="https://raw.githubusercontent.com/SohamShitole/SohamShitole/main/cards/timeline-f90daa2a.svg" alt="Career timeline: Adsgency AI, then Astorie" width="100%">
 
 <img src="https://raw.githubusercontent.com/SohamShitole/SohamShitole/main/cards/stack-d85bb0f6.svg" alt="Languages I write and the stack I build with" width="100%">
 
@@ -17,11 +17,11 @@ Software engineer at [Astorie](https://astorie.ai), working on AI agents, creati
 <summary><b>Detailed stats</b></summary>
 
 
-<img src="https://raw.githubusercontent.com/SohamShitole/SohamShitole/main/cards/astorie-stats-518afaa7.svg" alt="Work at Astorie: 14,539 contributions since Jul 2026" width="100%">
+<img src="https://raw.githubusercontent.com/SohamShitole/SohamShitole/main/cards/astorie-stats-b5d35903.svg" alt="Work at Astorie: 14,610 contributions since Jul 2026" width="100%">
 
 <img src="https://raw.githubusercontent.com/SohamShitole/SohamShitole/main/startup-stats.svg?v=3" alt="Before Astorie at Adsgency AI, Nov 2025 to Jun 2026: 5,043 contributions over 158 active days" width="100%">
 
-This year: **1.6M+ lines of code** (1.0M at Astorie, 600K+ at Adsgency AI) · **100+ features shipped** · at Astorie **4,600+ commits** and **1,389 PRs merged** (Dec 2026), plus **1,011 PRs merged** at Adsgency AI.
+This year: **1.6M+ lines of code** (1.0M at Astorie, 600K+ at Adsgency AI) · **100+ features shipped** · at Astorie **4,600+ commits** and **1,394 PRs merged** (Dec 2026), plus **1,011 PRs merged** at Adsgency AI.
 
 </details>
 
